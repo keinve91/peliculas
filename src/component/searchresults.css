@@ -1,0 +1,69 @@
+/* Container for the search results */
+.search-results {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: 400px;
+    overflow-y: auto;
+    background: #1e1e1e;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    z-index: 5;
+    padding: 10px 0;
+}
+
+/* List of results */
+.search-results ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Each list item (a search result) */
+.search-results li {
+    border-bottom: 1px solid #2f2f2f;
+}
+
+.search-results li:last-child {
+    border-bottom: none;
+}
+
+/* Link for each result card */
+.search-results a {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #f0f0f0;
+    transition: background-color 0.2s ease;
+}
+
+.search-results a:hover {
+    background-color: #2f2f2f;
+}
+
+/* Container for movie title and rating */
+.movie-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* Movie title and year text */
+.movie-info span {
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Rating label */
+.movie-rating {
+    font-size: 12px;
+    font-weight: bold;
+    color: #ffd700; /* Golden color for rating */
+    margin-top: 5px;
+}
